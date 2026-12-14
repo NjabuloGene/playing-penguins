@@ -15,7 +15,7 @@ Full-stack web platform for the fictional **Tumblewing Primary School** (Grades 
 
 ## Setup
 
-1. Configure `server/.env` (default local config already targets `postgresql://postgres:5432@localhost:5432/playing_penguins_db`).
+1. Configure `server/.env` with a PostgreSQL `DATABASE_URL`.
    Optional: add `GEMINI_API_KEY` in `server/.env` to enable live Gemini responses in the Parent Assistant (falls back automatically to the PostgreSQL `school_faq` matcher when unset).
 2. Create the database, apply `server/schema.sql`, and seed demo accounts & records:
 
@@ -45,11 +45,11 @@ All demo accounts use password `Demo1234!`:
 | Teacher (Grade R) | Mr. Sipho Dlamini | `grader@tumblewing.example` |
 | Parent | Mrs. Zanele Khumalo | `parent@demo.co.za` |
 
-> Before going live, remove `client/src/demo.js` (and its demo-bar references), update `client/src/content/schoolInfo.js` with confirmed school contact/banking details, and set `SHOW_PLACEHOLDER_NOTICE = false`.
+> Before going live, remove `client/src/demo.js` and its demo-account shortcuts, update `client/src/content/schoolInfo.js` with confirmed school contact/banking details, and set `SHOW_PLACEHOLDER_NOTICE = false`.
 
 ## Scripts
 
-- `npm run db:setup` — Create `playing_penguins_db` (if missing) and apply schema
+- `npm run db:setup` — Create the database named in `DATABASE_URL` (if missing) and apply schema
 - `npm run db:seed` — Seed demo users, learners, homework, fees, admissions, and FAQs (idempotent)
 - `npm run build` — Production Vite build for `client/`
 - `npm test` — Run client unit tests and server API integration tests

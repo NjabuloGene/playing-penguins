@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { DEMO_ACCOUNTS, DEMO_ENABLED } from '../demo';
 import { hrefFor } from '../routes';
 import Icon from './Icon';
 
@@ -10,7 +9,7 @@ const INFO_LINKS = [
   { route: 'policies', label: 'Policies' }
 ];
 
-export default function Header({ view, user, onLogout, onDemoLogin }) {
+export default function Header({ view, user, onLogout }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
   const infoRef = useRef(null);
@@ -57,20 +56,6 @@ export default function Header({ view, user, onLogout, onDemoLogin }) {
 
   return (
     <header className="site-header">
-      {DEMO_ENABLED && (
-        <div className="demo-bar">
-          <div className="container demo-bar-inner">
-            <span><strong>Demo mode</strong> (development only)</span>
-            <div className="demo-links">
-              {DEMO_ACCOUNTS.map((a) => (
-                <button key={a.email} type="button" className="link-btn" onClick={() => onDemoLogin(a.email)}>
-                  {a.label}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
 
       <div className="container header-inner">
         <a

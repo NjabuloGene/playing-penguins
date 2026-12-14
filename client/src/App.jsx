@@ -98,7 +98,7 @@ export default function App() {
         Skip to main content
       </a>
 
-      <Header view={view} user={user} onLogout={logout} onDemoLogin={demoLogin} />
+      <Header view={view} user={user} onLogout={logout} />
 
       <main id="main" tabIndex={-1} ref={mainRef} className="main-content">
         {view === 'home' && <HomeView onOpenChat={() => setChatOpen(true)} />}

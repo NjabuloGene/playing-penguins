@@ -290,20 +290,6 @@ code {
 .menu-bars::before { position: absolute; top: -6px; }
 .menu-bars::after { position: absolute; top: 6px; }
 
-/* Demo bar (development only) */
-.demo-bar { background: var(--blue-900); color: #e0f2fe; font-size: 0.78rem; padding: 4px 0; }
-.demo-bar-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
-.demo-links { display: flex; flex-wrap: wrap; gap: 14px; }
-.link-btn {
-  background: none;
-  border: 0;
-  padding: 0;
-  color: var(--yellow-200);
-  text-decoration: underline;
-  cursor: pointer;
-  font-size: 0.78rem;
-}
-.link-btn:hover { color: #ffffff; }
 
 /* ---------- Buttons ---------- */
 .btn {
