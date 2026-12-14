@@ -106,21 +106,21 @@ test('authentication, role guards, and full portal workflows', async () => {
 
   const teacherLogin = await api('/auth/login', {
     method: 'POST',
-    body: { email: 'grade1@playingpenguins.co.za', password: 'Demo1234!' }
+    body: { email: 'grade1@tumblewing.example', password: 'Demo1234!' }
   });
   assert.equal(teacherLogin.status, 200);
   const teacherToken = teacherLogin.data.token;
 
   const teacherRLogin = await api('/auth/login', {
     method: 'POST',
-    body: { email: 'grader@playingpenguins.co.za', password: 'Demo1234!' }
+    body: { email: 'grader@tumblewing.example', password: 'Demo1234!' }
   });
   assert.equal(teacherRLogin.status, 200);
   const teacherRToken = teacherRLogin.data.token;
 
   const adminLogin = await api('/auth/login', {
     method: 'POST',
-    body: { email: 'admin@playingpenguins.co.za', password: 'Demo1234!' }
+    body: { email: 'admin@tumblewing.example', password: 'Demo1234!' }
   });
   assert.equal(adminLogin.status, 200);
   const adminToken = adminLogin.data.token;
@@ -192,7 +192,7 @@ test('authentication, role guards, and full portal workflows', async () => {
       parent_full_name: 'Mrs. Mokoena',
       parent_id_number: '1234',
       parent_phone: '082 111 2222',
-      residential_address: 'Phola',
+      residential_address: 'Exampleville',
       popia_consent: true
     }
   });
@@ -211,7 +211,7 @@ test('authentication, role guards, and full portal workflows', async () => {
       parent_id_number: '8902105432081',
       parent_phone: '082 111 2222',
       parent_email: uniqueEmail,
-      residential_address: 'Stand 99, Phola',
+      residential_address: '99 Sample Street, Exampleville',
       popia_consent: true
     }
   });

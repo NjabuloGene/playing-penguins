@@ -1,6 +1,6 @@
-# Playing Penguins Primary School
+# Tumblewing Primary School
 
-Full-stack web platform for **Playing Penguins Primary School** (Grades RR–7, Mshadza Trust, Phola, Hazyview), including a public school site, 3-step online learner admissions, a role-based Parent/Teacher/Principal portal, real file uploads, and an FAQ/Gemini Parent Assistant.
+Full-stack web platform for the fictional **Tumblewing Primary School** (Grades RR–7), including a public school site, 3-step online learner admissions, a role-based Parent/Teacher/Principal portal, real file uploads, and an FAQ/Gemini Parent Assistant.
 
 ## Stack
 
@@ -40,9 +40,9 @@ All demo accounts use password `Demo1234!`:
 
 | Role | Name | Email |
 | :--- | :--- | :--- |
-| Principal / Admin | Mrs. Thandi Nkosi | `admin@playingpenguins.co.za` |
-| Teacher (Grade 1) | Miss Lerato Mokoena | `grade1@playingpenguins.co.za` |
-| Teacher (Grade R) | Mr. Sipho Dlamini | `grader@playingpenguins.co.za` |
+| Principal / Admin | Mrs. Thandi Nkosi | `admin@tumblewing.example` |
+| Teacher (Grade 1) | Miss Lerato Mokoena | `grade1@tumblewing.example` |
+| Teacher (Grade R) | Mr. Sipho Dlamini | `grader@tumblewing.example` |
 | Parent | Mrs. Zanele Khumalo | `parent@demo.co.za` |
 
 > Before going live, remove `client/src/demo.js` (and its demo-bar references), update `client/src/content/schoolInfo.js` with confirmed school contact/banking details, and set `SHOW_PLACEHOLDER_NOTICE = false`.

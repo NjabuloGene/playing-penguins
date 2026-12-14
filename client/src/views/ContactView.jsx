@@ -20,9 +20,8 @@ export default function ContactView() {
   const [form, setForm] = useState({ name: '', phone: '', message: '' });
   const set = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
 
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SCHOOL.addressLine)}`;
   const whatsappUrl = `https://wa.me/${SCHOOL.whatsappNumber}?text=${encodeURIComponent(
-    `Hello Playing Penguins, ${form.message}${form.name ? ` (${form.name})` : ''}`.trim()
+    `Hello Tumblewing Primary School, ${form.message}${form.name ? ` (${form.name})` : ''}`.trim()
   )}`;
 
   // No server needed: this opens the visitor's own email app with the message filled in.
@@ -40,7 +39,7 @@ export default function ContactView() {
           <div className="info-list">
             <InfoRow icon="pin" label="Address">
               <p>{SCHOOL.addressLine}</p>
-              <a href={mapsUrl} target="_blank" rel="noopener noreferrer">Get directions</a>
+              <a href={SCHOOL.mapsUrl} target="_blank" rel="noopener noreferrer">Get directions</a>
             </InfoRow>
             <InfoRow icon="phone" label="Telephone">
               <a href={SCHOOL.phoneHref}>{SCHOOL.phone}</a>

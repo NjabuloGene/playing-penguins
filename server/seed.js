@@ -9,7 +9,7 @@ const FAQS = [
     'Hours & Aftercare',
     'time,hours,open,close,aftercare,afternoon,care,pickup,drop,when',
     'What are the school and aftercare operating hours?',
-    'Playing Penguins Primary School is open Monday to Friday from 06:00 to 17:00. Morning drop-off starts at 06:00, formal classes begin at 07:30 and end at 13:00 (Grade RR–R), 13:30 (Grade 1–3), and 14:30 (Grade 4–7). Optional afternoon care runs until 17:00 sharp.'
+    'Tumblewing Primary School is open Monday to Friday from 06:00 to 17:00. Morning drop-off starts at 06:00, formal classes begin at 07:30 and end at 13:00 (Grade RR–R), 13:30 (Grade 1–3), and 14:30 (Grade 4–7). Optional afternoon care runs until 17:00 sharp.'
   ],
   [
     'Admissions',
@@ -31,9 +31,9 @@ const FAQS = [
   ],
   [
     'Location & Contact',
-    'where,location,address,phola,mshadza,hazyview,phone,contact,office,whatsapp,email',
+    'where,location,address,exampleville,phone,contact,office,whatsapp,email',
     'Where is the school located?',
-    'We are located in Mshadza Trust, Phola (Hazyview area), Mpumalanga. Office hours are Monday to Friday, 07:00 – 16:30. You can message teachers directly through the Parent Portal or reach us via the Contact page.'
+    'We are located in Exampleville, South Africa. Office hours are Monday to Friday, 07:00 – 16:30. You can message teachers directly through the Parent Portal or reach us via the Contact page.'
   ]
 ];
 
@@ -45,9 +45,9 @@ async function seed() {
       `
       INSERT INTO users (full_name, email, phone, password_hash, role, assigned_grade)
       VALUES
-        ('Mrs. Thandi Nkosi (Principal)', 'admin@playingpenguins.co.za', '072 410 8821', $1, 'admin', NULL),
-        ('Miss Lerato Mokoena', 'grade1@playingpenguins.co.za', '076 332 1904', $1, 'teacher', 'Grade 1'),
-        ('Mr. Sipho Dlamini', 'grader@playingpenguins.co.za', '082 554 7710', $1, 'teacher', 'Grade R'),
+        ('Mrs. Thandi Nkosi (Principal)', 'admin@tumblewing.example', '072 410 8821', $1, 'admin', NULL),
+        ('Miss Lerato Mokoena', 'grade1@tumblewing.example', '076 332 1904', $1, 'teacher', 'Grade 1'),
+        ('Mr. Sipho Dlamini', 'grader@tumblewing.example', '082 554 7710', $1, 'teacher', 'Grade R'),
         ('Mrs. Zanele Khumalo', 'parent@demo.co.za', '079 881 2234', $1, 'parent', NULL)
       ON CONFLICT (email) DO NOTHING;
       `,
@@ -56,16 +56,16 @@ async function seed() {
 
     const { rows: users } = await pool.query(
       `SELECT id, role, email FROM users WHERE email IN (
-        'admin@playingpenguins.co.za',
-        'grade1@playingpenguins.co.za',
-        'grader@playingpenguins.co.za',
+        'admin@tumblewing.example',
+        'grade1@tumblewing.example',
+        'grader@tumblewing.example',
         'parent@demo.co.za'
       )`
     );
 
     const parent = users.find((u) => u.email === 'parent@demo.co.za');
-    const grade1Teacher = users.find((u) => u.email === 'grade1@playingpenguins.co.za');
-    const gradeRTeacher = users.find((u) => u.email === 'grader@playingpenguins.co.za');
+    const grade1Teacher = users.find((u) => u.email === 'grade1@tumblewing.example');
+    const gradeRTeacher = users.find((u) => u.email === 'grader@tumblewing.example');
 
     if (parent && grade1Teacher) {
       await pool.query(
@@ -159,7 +159,7 @@ async function seed() {
         VALUES (
           'Amahle', 'Mahlangu', '2020-05-14', 'Grade 1', TRUE,
           'Mr. Mandla Mahlangu', '8805145432081', '073 901 4412',
-          'mandla.m@gmail.com', 'Stand 412, Mshadza Trust, Phola, Hazyview', 'No known allergies', TRUE
+          'mandla.m@gmail.com', '1 Learning Lane, Exampleville', 'No known allergies', TRUE
         );
       `);
     }

@@ -9,13 +9,14 @@
 export const SHOW_PLACEHOLDER_NOTICE = true;
 
 export const SCHOOL = {
-  name: 'Playing Penguins Primary School',
-  addressLine: 'Mshadza Trust, Phola, Hazyview, Mpumalanga',
-  phone: '013 000 0000',
-  phoneHref: 'tel:+27130000000',
-  whatsapp: '060 000 0000',
-  whatsappNumber: '27600000000', // international format, no + or spaces
-  email: 'info@playingpenguins.co.za',
+  name: 'Tumblewing Primary School',
+  addressLine: '1 Learning Lane, Exampleville, South Africa',
+  mapsUrl: 'https://maps.google.com/?q=Exampleville%2C+South+Africa',
+  phone: '000 000 0000',
+  phoneHref: 'tel:+27000000000',
+  whatsapp: '000 000 0000',
+  whatsappNumber: '27000000000', // international format, no + or spaces
+  email: 'office@tumblewing.example',
   officeHours: 'Monday to Friday, 07:00 – 16:30'
 };
 
@@ -66,7 +67,7 @@ export const FEES = {
     'Please speak to the school office early if you need to arrange a payment plan.'
   ],
   banking: [
-    ['Account name', 'Playing Penguins Primary School'],
+    ['Account name', 'Tumblewing Primary School'],
     ['Bank', 'To be confirmed'],
     ['Account number', '000 000 0000'],
     ['Branch code', '000 000']

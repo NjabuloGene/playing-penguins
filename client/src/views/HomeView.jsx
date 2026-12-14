@@ -9,7 +9,7 @@ const FEATURES = [
   {
     icon: 'clock',
     title: 'Care from 06:00 to 17:00',
-    text: 'Early drop-off and afternoon care for working parents around Hazyview and Mbombela.',
+    text: 'Early drop-off and afternoon care for working parents in Exampleville.',
     cta: 'View school times',
     to: 'times'
   },
@@ -59,12 +59,12 @@ export default function HomeView({ onOpenChat }) {
       <section className="hero">
         <div className="container hero-inner">
           <div className="hero-copy">
-            <p className="eyebrow">2027 admissions open · Phola, Hazyview</p>
+            <p className="eyebrow">2027 admissions open · Exampleville</p>
             <h1 className="hero-title">
               Nurturing bright young minds from <span className="hl">Grade RR to Grade 7</span>
             </h1>
             <p className="hero-text">
-              Safe primary and early-learning education in Mshadza Trust, with full-day care from{' '}
+              Safe primary and early-learning education in Exampleville, with full-day care from{' '}
               <strong>06:00 to 17:00</strong>.
             </p>
             <div className="btn-row">

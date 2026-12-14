@@ -118,7 +118,7 @@ export default function ApplyView({ onNavigate, notify, onDemoLogin }) {
                 Back to home
               </button>
               {DEMO_ENABLED && (
-                <button type="button" className="btn btn-secondary" onClick={() => onDemoLogin('admin@playingpenguins.co.za')}>
+                <button type="button" className="btn btn-secondary" onClick={() => onDemoLogin('admin@tumblewing.example')}>
                   Open Principal admissions view (demo)
                 </button>
               )}
@@ -209,7 +209,7 @@ export default function ApplyView({ onNavigate, notify, onDemoLogin }) {
                   {(p) => <input {...p} type="email" className="input" autoComplete="email" value={form.parent_email} onChange={set('parent_email')} />}
                 </Field>
               </div>
-              <Field label="Residential address (Phola / Hazyview)" required>
+              <Field label="Residential address (Exampleville area)" required>
                 {(p) => <input {...p} className="input" autoComplete="street-address" value={form.residential_address} onChange={set('residential_address')} />}
               </Field>
             </>
@@ -248,7 +248,7 @@ export default function ApplyView({ onNavigate, notify, onDemoLogin }) {
               <label className="checkbox-row">
                 <input type="checkbox" required checked={form.popia_consent} onChange={set('popia_consent')} />
                 <span>
-                  <strong>POPIA consent:</strong> I consent to Playing Penguins Primary School storing my child’s and my
+                  <strong>POPIA consent:</strong> I consent to Tumblewing Primary School storing my child’s and my
                   contact details for admissions, academic records and school communication.
                 </span>
               </label>

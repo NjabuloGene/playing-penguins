@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container footer-grid">
         <div>
           <p className="footer-brand">
-            <img src="/favicon.svg" alt="" width="28" height="28" /> Playing Penguins Primary School
+            <img src="/favicon.svg" alt="" width="28" height="28" /> {SCHOOL.name}
           </p>
           <p className="footer-text">{SCHOOL.addressLine}</p>
           <p className="footer-text">Grade RR – Grade 7 · Care {CARE.opens} – {CARE.closes}</p>
@@ -35,7 +35,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <p>© {new Date().getFullYear()} Playing Penguins Primary School. Your information is handled in line with POPIA.</p>
+        <p>© {new Date().getFullYear()} {SCHOOL.name}. Your information is handled in line with POPIA.</p>
       </div>
     </footer>
   );

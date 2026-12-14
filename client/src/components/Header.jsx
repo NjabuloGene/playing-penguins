@@ -77,12 +77,12 @@ export default function Header({ view, user, onLogout, onDemoLogin }) {
           href={hrefFor('home')}
           className="brand"
           onClick={close}
-          aria-label="Playing Penguins Primary School, home page"
+          aria-label="Tumblewing Primary School, home page"
         >
           <img src="/favicon.svg" alt="" width="40" height="40" className="brand-logo" />
           <span className="brand-text">
-            <span className="brand-title">Playing Penguins</span>
-            <span className="brand-subtitle">Primary School • Phola</span>
+            <span className="brand-title">Tumblewing</span>
+            <span className="brand-subtitle">Primary School</span>
           </span>
         </a>
 

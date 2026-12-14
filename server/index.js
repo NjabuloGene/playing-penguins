@@ -10,4 +10,4 @@ const app = createApp({
 });
 
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`Playing Penguins Server running on port ${PORT}`));
+app.listen(PORT, () => console.log(`Tumblewing Primary School server running on port ${PORT}`));

@@ -799,7 +799,7 @@ function createApp({ pool, jwtSecret, geminiApiKey, uploadsDir } = {}) {
               body: JSON.stringify({
                 contents: [{
                   parts: [{
-                    text: `You are the friendly Parent Assistant for Playing Penguins Primary School (Grades RR to 7, open 06:00–17:00 in Mshadza Trust, Phola, Hazyview). Answer briefly and warmly using ONLY this school info:\n\n${context}\n\nParent question: ${message}`
+                    text: `You are the friendly Parent Assistant for Tumblewing Primary School (Grades RR to 7, open 06:00–17:00 in Exampleville). Answer briefly and warmly using ONLY this school info:\n\n${context}\n\nParent question: ${message}`
                   }]
                 }]
               })
@@ -840,7 +840,7 @@ function createApp({ pool, jwtSecret, geminiApiKey, uploadsDir } = {}) {
       }
 
       return res.json({
-        reply: "Sawubona / Hello! I'm the Playing Penguins Parent Assistant. I can help with school & aftercare hours (06:00–17:00), Grade RR–7 registration requirements, 2027 school fees, uniforms, or location & contact details. What would you like to check?",
+        reply: "Sawubona / Hello! I'm the Tumblewing Primary School Parent Assistant. I can help with school & aftercare hours (06:00–17:00), Grade RR–7 registration requirements, 2027 school fees, uniforms, or location & contact details. What would you like to check?",
         mode: 'simulation'
       });
     } catch (err) {

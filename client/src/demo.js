@@ -6,6 +6,6 @@ export const DEMO_PASSWORD = 'Demo1234!';
 
 export const DEMO_ACCOUNTS = [
   { label: 'Parent (Mrs. Khumalo)', email: 'parent@demo.co.za' },
-  { label: 'Teacher (Miss Mokoena)', email: 'grade1@playingpenguins.co.za' },
-  { label: 'Principal (Mrs. Nkosi)', email: 'admin@playingpenguins.co.za' }
+  { label: 'Teacher (Miss Mokoena)', email: 'grade1@tumblewing.example' },
+  { label: 'Principal (Mrs. Nkosi)', email: 'admin@tumblewing.example' }
 ];
